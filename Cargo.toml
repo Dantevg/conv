@@ -1,0 +1,15 @@
+[package]
+name = "conv"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+unreadable-literal = "allow"
+cast-precision-loss = "allow"
+cast-possible-truncation = "allow"
+default-trait-access = "allow"
+wildcard-imports = "allow"
+too-many-lines = "allow"
